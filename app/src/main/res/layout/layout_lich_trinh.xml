@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mau_nen_man_hinh"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/text_calendar_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lịch trình"
+        android:textColor="@color/chu_tieuh_de"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/text_calendar_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:text="26 Dec"
+        android:textColor="@color/chu_phu"
+        android:textSize="32sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/text_calendar_title"
+        app:layout_constraintStart_toEndOf="@id/text_calendar_title" />
+
+    <!-- Date Selector Row: 5 ô ngày được sinh động (không hard code), tự tính quanh ngày hiện tại -->
+    <LinearLayout
+        android:id="@+id/row_dates"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@id/text_calendar_title">
+
+        <LinearLayout
+            android:id="@+id/day_container_0"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center"
+            android:paddingVertical="8dp"
+            android:orientation="vertical">
+            <TextView android:id="@+id/text_day_name_0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:textColor="@color/chu_phu" />
+            <TextView android:id="@+id/text_day_number_0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="16sp" android:textColor="@color/chu_phu" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/day_container_1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center"
+            android:paddingVertical="8dp"
+            android:orientation="vertical">
+            <TextView android:id="@+id/text_day_name_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:textColor="@color/chu_phu" />
+            <TextView android:id="@+id/text_day_number_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="16sp" android:textColor="@color/chu_phu" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/day_container_2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center"
+            android:paddingVertical="8dp"
+            android:orientation="vertical">
+            <TextView android:id="@+id/text_day_name_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:textColor="@color/chu_phu" />
+            <TextView android:id="@+id/text_day_number_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="16sp" android:textColor="@color/chu_phu" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/day_container_3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center"
+            android:paddingVertical="8dp"
+            android:orientation="vertical">
+            <TextView android:id="@+id/text_day_name_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:textColor="@color/chu_phu" />
+            <TextView android:id="@+id/text_day_number_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="16sp" android:textColor="@color/chu_phu" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/day_container_4"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center"
+            android:paddingVertical="8dp"
+            android:orientation="vertical">
+            <TextView android:id="@+id/text_day_name_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:textColor="@color/chu_phu" />
+            <TextView android:id="@+id/text_day_number_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="16sp" android:textColor="@color/chu_phu" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/text_empty_schedule"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:gravity="center"
+        android:text="Không có công việc nào cho ngày này"
+        android:textColor="@color/chu_phu"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/row_dates" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/row_dates">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_view_schedule"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+            tools:listitem="@layout/layout_item_lich_trinh" />
+
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

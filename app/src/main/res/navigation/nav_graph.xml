@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/FragmentDanhSach">
+
+    <fragment
+        android:id="@+id/FragmentDanhSach"
+        android:name="com.example.giaodien_btl.FragmentDanhSach"
+        android:label="Danh sách công việc"
+        tools:layout="@layout/layout_danh_sach_cv">
+        <action
+            android:id="@+id/action_FragmentDanhSach_to_FragmentChiTietCV"
+            app:destination="@id/FragmentChiTietCV" />
+        <action
+            android:id="@+id/action_FragmentDanhSach_to_FragmentThemCongViec"
+            app:destination="@id/FragmentThemCongViec" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/FragmentThemCongViec"
+        android:name="com.example.giaodien_btl.FragmentThemCongViec"
+        android:label="Thêm công việc"
+        tools:layout="@layout/layout_them_cong_viec">
+        <action
+            android:id="@+id/action_FragmentThemCongViec_to_FragmentDanhSach"
+            app:destination="@id/FragmentDanhSach"
+            app:popUpTo="@id/FragmentDanhSach"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/FragmentLichTrinh"
+        android:name="com.example.giaodien_btl.FragmentLichTrinh"
+        android:label="Lịch trình"
+        tools:layout="@layout/layout_lich_trinh">
+        <action
+            android:id="@+id/action_FragmentLichTrinh_to_FragmentChiTietCV"
+            app:destination="@id/FragmentChiTietCV" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/FragmentThongKe"
+        android:name="com.example.giaodien_btl.FragmentThongKe"
+        android:label="Thống kê"
+        tools:layout="@layout/layout_thong_ke">
+    </fragment>
+
+    <fragment
+        android:id="@+id/FragmentCaNhan"
+        android:name="com.example.giaodien_btl.FragmentCaNhan"
+        android:label="Cá nhân"
+        tools:layout="@layout/layout_ca_nhan">
+    </fragment>
+
+    <fragment
+        android:id="@+id/FragmentChiTietCV"
+        android:name="com.example.giaodien_btl.FragmentChiTietCV"
+        android:label="Chi tiết công việc"
+        tools:layout="@layout/layout_chi_tiet_cv">
+        <argument
+            android:name="congViec"
+            app:argType="com.example.giaodien_btl.CongViec" />
+        <action
+            android:id="@+id/action_FragmentChiTietCV_to_FragmentDanhSach"
+            app:destination="@id/FragmentDanhSach" />
+    </fragment>
+</navigation>

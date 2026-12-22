@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Tông màu chủ đạo Xanh Dương Nhẹ -->
+    <color name="blue_primary">#2196F3</color>
+    <color name="blue_primary_dark">#1976D2</color>
+    <color name="blue_light">#E3F2FD</color>
+    <color name="blue_accent">#03A9F4</color>
+    <color name="blue_soft">#BBDEFB</color>
+
+    <!-- Màu văn bản -->
+    <color name="chu_tieuh_de">#1A237E</color> <!-- Xanh đậm -->
+    <color name="chu_phu">#78909C</color> <!-- Xám xanh -->
+    <color name="fab_nen">#2196F3</color> <!-- Xanh dương -->
+
+    <!-- Màu pastel cho danh mục (Tông xanh) -->
+    <color name="suc_khoe_bg">#E1F5FE</color>
+    <color name="suc_khoe_icon">#0288D1</color>
+
+    <color name="cong_viec_bg">#E3F2FD</color>
+    <color name="cong_viec_icon">#1E88E5</color>
+
+    <color name="tam_tri_bg">#E0F7FA</color>
+    <color name="tam_tri_icon">#00ACC1</color>
+
+    <color name="khac_bg">#ECEFF1</color>
+    <color name="khac_icon">#546E7A</color>
+
+    <!-- Màu tag (Tông xanh) -->
+    <color name="tag_health_bg">#B3E5FC</color>
+    <color name="tag_health_text">#01579B</color>
+    <color name="tag_work_bg">#BBDEFB</color>
+    <color name="tag_work_text">#0D47A1</color>
+    <color name="tag_mental_bg">#B2EBF2</color>
+    <color name="tag_mental_text">#006064</color>
+
+    <!-- Màu "ngữ nghĩa" thích ứng theo chế độ sáng/tối.
+         Ở chế độ sáng giá trị giống hệt trước đây; giá trị tối được định nghĩa
+         đè lại trong res/values-night/colors.xml, các layout không cần sửa gì thêm. -->
+    <color name="mau_nen_man_hinh">#FFFFFFFF</color>
+    <color name="mau_icon_tren_nen">#FF000000</color>
+
+    <!-- Màu hệ thống cũ để tránh lỗi compile -->
+    <color name="primary_teal">#2196F3</color>
+    <color name="primary_teal_light">#90CAF9</color>
+    <color name="nen_sang">#FFFFFF</color>
+</resources>

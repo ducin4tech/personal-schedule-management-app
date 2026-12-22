@@ -1,0 +1,20 @@
+# Gradle
+.gradle/
+build/
+/app/build/
+
+# Local config (machine-specific SDK path)
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Misc
+*.apk
+*.aab
+.DS_Store
+Thumbs.db

@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.GiaoDien_BTL" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/fab_nen</item>
+        <item name="android:windowBackground">@color/mau_nen_man_hinh</item>
+        <item name="colorSurface">@color/mau_nen_man_hinh</item>
+        <item name="colorOnSurface">@color/chu_tieuh_de</item>
+        <item name="colorOnSurfaceVariant">@color/chu_phu</item>
+        <item name="colorOnBackground">@color/chu_tieuh_de</item>
+    </style>
+
+    <style name="Theme.GiaoDien_BTL" parent="Base.Theme.GiaoDien_BTL" />
+
+    <style name="ShapeAppearance.App.MediumComponent" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="Widget.App.FAB" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.App.MediumComponent</item>
+        <item name="backgroundTint">@color/fab_nen</item>
+        <item name="tint">@color/white</item>
+    </style>
+</resources>
